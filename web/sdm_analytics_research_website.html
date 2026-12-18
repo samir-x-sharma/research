@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SDM Analytics LLC — Quantitative Fixed Income &amp; Treasury Derivatives Research</title>
+  <style>
+    :root {
+      --bg-primary: #060d1a; --bg-secondary: #0b162c; --bg-card: #0f1e3a;
+      --border-subtle: rgba(148, 163, 184, 0.16); --border-gold: rgba(212, 175, 55, 0.42);
+      --text-primary: #f8fafc; --text-secondary: #cbd5e1; --text-muted: #94a3b8;
+      --accent-gold: #d4af37; --accent-cyan: #38bdf8; --accent-emerald: #10b981;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-serif: Georgia, "Times New Roman", serif;
+      --font-mono: "SFMono-Regular", Consolas, Menlo, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg-primary); color: var(--text-primary); font-family: var(--font-sans); line-height: 1.65; }
+    header { position: sticky; top: 0; z-index: 100; background: rgba(6, 13, 26, 0.94); border-bottom: 1px solid var(--border-subtle); }
+    .nav-container { max-width: 1200px; margin: 0 auto; padding: 0.75rem 1.5rem; display: flex; align-items: center; justify-content: space-between; }
+    nav ul { display: flex; list-style: none; gap: 1.5rem; align-items: center; }
+    nav a { color: var(--text-secondary); text-decoration: none; font-size: 0.88rem; }
+    nav a:hover { color: var(--accent-gold); }
+    .nav-cta { background: linear-gradient(135deg, #d4af37, #b45309); color: #060d1a !important; font-weight: 700; padding: 0.48rem 1rem; border-radius: 6px; }
+    .hero { padding: 4.5rem 1.5rem; background: linear-gradient(180deg, #060d1a 0%, #0b162c 100%); border-bottom: 1px solid var(--border-subtle); }
+    .hero-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem; align-items: center; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-cyan); text-transform: uppercase; letter-spacing: 0.1em; }
+    h1 { font-family: var(--font-serif); font-size: 2.6rem; line-height: 1.2; margin: 0.75rem 0 1.1rem; }
+    h1 span { color: var(--accent-gold); }
+    .telemetry-card { background: var(--bg-card); border: 1px solid var(--border-gold); border-radius: 12px; padding: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.82rem; margin: 1rem 0; }
+    th { text-align: left; color: var(--text-muted); padding: 0.45rem; border-bottom: 1px solid var(--border-subtle); }
+    td { padding: 0.55rem 0.45rem; border-bottom: 1px solid rgba(148,163,184,0.08); }
+    section { padding: 4rem 1.5rem; border-bottom: 1px solid var(--border-subtle); }
+    .container { max-width: 1200px; margin: 0 auto; }
+    h2 { font-family: var(--font-serif); font-size: 2rem; margin-bottom: 0.75rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2rem; }
+    .card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 1.6rem; }
+    .card h3 { font-family: var(--font-serif); margin-bottom: 0.6rem; }
+    pre { background: #050b16; border: 1px solid var(--border-subtle); border-radius: 8px; padding: 1rem; overflow-x: auto; font-family: var(--font-mono); font-size: 0.8rem; color: #e2e8f0; margin-top: 1rem; }
+    footer { background: #040914; padding: 2.5rem 1.5rem; font-size: 0.8rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="#" aria-label="SDM Analytics — Curve Dynamics">
+        <img src="../assets/SDM_Analytics_Curve_Dynamics_Navbar_Lockup.svg" alt="SDM Analytics — Curve Dynamics" height="48" />
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#pillars">Research Pillars</a></li>
+          <li><a href="#lab">Quant Lab</a></li>
+          <li><a href="#publications">Curve Dynamics</a></li>
+          <li><a href="mailto:ssharma.sdm@gmail.com" class="nav-cta">Request Research Access</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Quantitative Fixed Income &amp; Rates Microstructure</span>
+        <h1>Empirical Research in <span>U.S. Treasury Derivatives</span> &amp; Curve Dynamics</h1>
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+          SDM Analytics LLC conducts systematic quantitative research across CBOT U.S. Treasury futures,
+          DV01-weighted yield curve spreads, Cheapest-to-Deliver (CTD) conversion mechanics, and
+          open-core Python &amp; R analytics.
+        </p>
+        <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-gold);">
+          Samir Sharma, Founder &amp; Principal Researcher • ssharma.sdm@gmail.com
+        </p>
+      </div>
+      <div class="telemetry-card">
+        <strong style="font-family: var(--font-mono); color: var(--accent-gold); font-size: 0.85rem;">FRIDAY SETTLEMENT CURVE RADAR</strong>
+        <table>
+          <thead><tr><th>Sector</th><th>CME ICS</th><th>CTD Ratio</th><th>Z-Score</th><th>Regime</th></tr></thead>
+          <tbody>
+            <tr><td>2s5s Note</td><td>TUF</td><td>1 ZT : 1 ZF</td><td>-0.41σ</td><td>Neutral</td></tr>
+            <tr><td>5s10s Note</td><td>FYT</td><td>3 ZF : 2 ZN</td><td>-1.92σ</td><td style="color:var(--accent-emerald);font-weight:bold;">Steepener</td></tr>
+            <tr><td>10s30s Bond</td><td>NOB</td><td>2 ZN : 1 ZB</td><td>+0.68σ</td><td>Neutral</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="pillars">
+    <div class="container">
+      <h2>Core Quantitative Research Pillars</h2>
+      <div class="grid-3">
+        <div class="card"><h3>01. CTD DV01 Weighting</h3><p>Dynamic Cheapest-to-Deliver modified duration ratios snapped to retail integer baskets (3 ZF : 2 ZN, 2 ZN : 1 ZB) with 70%–85% CME margin offsets.</p></div>
+        <div class="card"><h3>02. Stochastic Mean Reversion</h3><p>Ornstein-Uhlenbeck diffusion modeling and 60-day rolling Z-scores (±1.75σ) paired with Treasury auction cycles and CFTC TFF positioning.</p></div>
+        <div class="card"><h3>03. Open-Core Python &amp; R</h3><p>Zero-look-ahead Friday-close to Monday-open backtest engines in Python (pandas/numpy) and R (data.table/TTR).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lab" style="background: var(--bg-secondary);">
+    <div class="container">
+      <h2>Reference Signal Specification (Python)</h2>
+      <pre>dv01_front = (px_front * cf_front * dur_front * mult_front) / 10000.0
+dv01_back  = (px_back  * cf_back  * dur_back  * mult_back)  / 10000.0
+qty_front  = round((dv01_back / dv01_front) * qty_back)
+z_score    = (spread_usd - spread_usd.rolling(60).mean()) / spread_usd.rolling(60).std()</pre>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="container">
+      <h2>Curve Dynamics Weekly Research Tiers</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Observer Digest ($0/mo)</h3><p>Sunday 2s5s, 5s10s, 10s30s Z-score dashboard, U.S. Treasury auction schedule, and monthly performance log.</p></div>
+        <div class="card" style="border-color: var(--accent-gold);"><h3>Curve Trader Brief ($49/mo)</h3><p>Complete Sunday execution dispatch, locked integer contract ratios, hard dollar stops, and CFTC TFF positioning filters.</p></div>
+        <div class="card"><h3>Quant / Pro Suite ($99/mo)</h3><p>Full Python &amp; R private GitHub repository, CTD duration ingestion adapters, and Micro Treasury Yield sizing modules.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>SDM Analytics LLC</strong> • Contact: <a href="mailto:ssharma.sdm@gmail.com" style="color:var(--accent-gold);">ssharma.sdm@gmail.com</a></p>
+      <p style="margin-top:0.5rem;">Regulatory &amp; CFTC Rule 4.41 Disclosure: Impersonal educational research under Investment Advisers Act Section 202(a)(11)(D) and CFTC Rule 4.14(a)(9). Hypothetical performance results have inherent limitations.</p>
+    </div>
+  </footer>
+</body>
+</html>
